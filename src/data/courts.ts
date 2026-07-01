@@ -114,4 +114,21 @@ export const CITY_COURTS: Record<string, Court[]> = {
     { id: 'cq_04', name: '华熙文体中心篮球公园', address: '巴南区平江东路', lat: 29.3954, lng: 106.5412, isFree: false, onlineCount: 8, courts: 2, surface: 'hardwood', lighting: true, heatLevel: 'cool', openHours: '07:00 - 23:00', tags: ['室内木地板', '付费', '夜场灯光'] },
     { id: 'cq_05', name: '北碚体育运动公园球场', address: '北碚区冯时行路', lat: 29.8324, lng: 106.4312, isFree: true, onlineCount: 11, courts: 2, surface: 'concrete', lighting: false, heatLevel: 'warm', openHours: '08:00 - 20:00', tags: ['水泥地面', '免费'] },
   ],
+
+  '香港': [
+    { id: 'hk_01', name: '维多利亚公园篮球场', address: '铜锣湾高士威道', lat: 22.2810, lng: 114.1887, isFree: true, onlineCount: 22, courts: 2, surface: 'asphalt', lighting: true, heatLevel: 'hot', openHours: '07:00 - 23:00', tags: ['免费', '夜场灯光', '港岛核心'] },
+    { id: 'hk_02', name: '麦花臣球场', address: '旺角洗衣街59号', lat: 22.3174, lng: 114.1703, isFree: false, onlineCount: 30, courts: 3, surface: 'rubber', lighting: true, heatLevel: 'hot', openHours: '07:00 - 23:00', tags: ['塑胶地面', '付费', '夜场灯光', '九龙旺区'] },
+    { id: 'hk_03', name: '修顿游乐场篮球场', address: '湾仔轩尼诗道130号', lat: 22.2779, lng: 114.1735, isFree: true, onlineCount: 18, courts: 2, surface: 'asphalt', lighting: true, heatLevel: 'warm', openHours: '07:00 - 23:00', tags: ['免费', '夜场灯光', '湾仔地标'] },
+    { id: 'hk_04', name: '花墟公园篮球场', address: '旺角界限街', lat: 22.3251, lng: 114.1728, isFree: true, onlineCount: 12, courts: 1, surface: 'concrete', lighting: true, heatLevel: 'warm', openHours: '07:00 - 23:00', tags: ['免费', '夜场灯光'] },
+    { id: 'hk_05', name: '青衣东北公园篮球场', address: '青衣担杆山路10号', lat: 22.3586, lng: 114.1054, isFree: true, onlineCount: 8, courts: 2, surface: 'asphalt', lighting: false, heatLevel: 'cool', openHours: '07:00 - 22:00', tags: ['免费', '海滨风景', '新界西'] },
+    { id: 'hk_06', name: '将军澳运动场篮球场', address: '将军澳宝康路109号', lat: 22.3124, lng: 114.2612, isFree: true, onlineCount: 6, courts: 2, surface: 'rubber', lighting: true, heatLevel: 'cool', openHours: '07:00 - 23:00', tags: ['橡胶地面', '免费', '夜场灯光'] },
+  ],
+
+  '沈阳': [
+    { id: 'sy_01', name: '沈阳奥林匹克体育中心篮球场', address: '浑南区浑南中路30号', lat: 41.7384, lng: 123.4561, isFree: false, onlineCount: 32, courts: 4, surface: 'rubber', lighting: true, heatLevel: 'hot', openHours: '07:00 - 23:00', tags: ['塑胶地面', '付费', '夜场灯光', '专业设施'] },
+    { id: 'sy_02', name: '铁西体育公园篮球场', address: '铁西区重工北街66号', lat: 41.8023, lng: 123.3472, isFree: true, onlineCount: 20, courts: 3, surface: 'rubber', lighting: true, heatLevel: 'hot', openHours: '07:00 - 23:00', tags: ['塑胶地面', '免费', '夜场灯光'] },
+    { id: 'sy_03', name: '五里河公园篮球场', address: '和平区五里河街', lat: 41.7698, lng: 123.4327, isFree: true, onlineCount: 14, courts: 2, surface: 'asphalt', lighting: true, heatLevel: 'warm', openHours: '07:00 - 23:00', tags: ['免费', '夜场灯光', '河畔风景'] },
+    { id: 'sy_04', name: '浑南市民公园球场', address: '浑南区世纪路15号', lat: 41.7253, lng: 123.4623, isFree: true, onlineCount: 10, courts: 2, surface: 'rubber', lighting: true, heatLevel: 'warm', openHours: '07:00 - 23:00', tags: ['塑胶地面', '免费', '夜场灯光'] },
+    { id: 'sy_05', name: '北陵公园篮球场', address: '皇姑区泰山路12号', lat: 41.8402, lng: 123.4213, isFree: true, onlineCount: 7, courts: 1, surface: 'concrete', lighting: false, heatLevel: 'cool', openHours: '08:00 - 20:00', tags: ['免费', '公园内', '皇姑老城'] },
+  ],
 };

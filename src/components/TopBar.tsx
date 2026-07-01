@@ -1,8 +1,8 @@
-﻿import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { Search, MapPin, ChevronDown, Check, Locate } from 'lucide-react';
 import { Court, getHeatFromCount, getHeatLabel, HeatLevel } from '@/data/courts';
 
-const CITIES = ['上海', '北京', '广州', '深圳', '成都', '杭州', '武汉', '南京', '西安', '重庆'] as const;
+const CITIES = ['上海', '北京', '广州', '深圳', '成都', '杭州', '武汉', '南京', '西安', '重庆', '香港', '沈阳'] as const;
 
 const HEAT_DOT: Record<HeatLevel, string> = {
   hot: '#FF3D00',

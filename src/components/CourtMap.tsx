@@ -1,4 +1,4 @@
-﻿import { useEffect, useRef, useState, useCallback, useMemo } from 'react';
+import { useEffect, useRef, useState, useCallback, useMemo } from 'react';
 import L from 'leaflet';
 import { Court } from '@/data/courts';
 import { CourtDetailCard } from './CourtDetailCard';
@@ -21,6 +21,8 @@ const CITY_COORDS: Record<string, [number, number]> = {
   '南京': [32.0603, 118.7969],
   '西安': [34.3416, 108.9398],
   '重庆': [29.5630, 106.5516],
+  '香港': [22.3193, 114.1694],
+  '沈阳': [41.8057, 123.4315],
 };
 
 function createCourtIcon(court: Court, isSelected: boolean) {
@@ -132,6 +134,7 @@ export function CourtMap() {
   }, [pickingLocation]);
 
   const [locateActive, setLocateActive] = useState(false);
+  const [locationDismissed, setLocationDismissed] = useState(false);
 
   // When detection succeeds, switch city
   useEffect(() => {
@@ -344,7 +347,7 @@ export function CourtMap() {
   return (
     <div className="w-full h-full flex items-center justify-center bg-background p-5">
         {/* Location permission prompt */}
-        {!locateActive && !geo.denied && (
+        {!locateActive && !locationDismissed && !geo.denied && (
           <div className="absolute top-[4.5rem] left-4 right-4 z-[950] pointer-events-auto">
             <div
               className="flex items-center justify-between gap-3 rounded-2xl px-4 py-3"
@@ -371,7 +374,7 @@ export function CourtMap() {
                   开启
                 </button>
                 <button
-                  onClick={() => setLocateActive(false)}
+                  onClick={() => setLocationDismissed(true)}
                   className="rounded-full px-4 py-1.5 text-xs font-medium text-white/40 transition-all"
                   style={{ background: 'rgba(255,255,255,0.08)' }}
                 >

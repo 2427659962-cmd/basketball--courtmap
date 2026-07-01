@@ -1,4 +1,4 @@
-﻿import { useState, useCallback } from 'react';
+import { useState, useCallback } from 'react';
 
 // Supported cities and their coordinates for distance matching
 const SUPPORTED_CITIES: { name: string; lat: number; lng: number }[] = [
@@ -12,6 +12,7 @@ const SUPPORTED_CITIES: { name: string; lat: number; lng: number }[] = [
   { name: '南京', lat: 32.0603, lng: 118.7969 },
   { name: '西安', lat: 34.3416, lng: 108.9398 },
   { name: '重庆', lat: 29.563, lng: 106.5516 },
+  { name: '沈阳', lat: 41.8057, lng: 123.4315 },
 ];
 
 function haversineDistance(lat1: number, lng1: number, lat2: number, lng2: number): number {
